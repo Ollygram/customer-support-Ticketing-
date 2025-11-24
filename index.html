@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Support Ticketing</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <h1>Support Dashboard</h1>
+      <button class="new-ticket">+ New Ticket</button>
+    </header>
+
+    <main class="main-container">
+      <aside class="sidebar">
+        <h2>Filters</h2>
+        <label for="status">Status:</label>
+        <select id="status">
+          <option>All</option>
+          <option>Open</option>
+          <option>In Progress</option>
+          <option>Closed</option>
+        </select>
+
+        <label for="priority">Priority:</label>
+        <select id="priority">
+          <option>All</option>
+          <option>High</option>
+          <option>Medium</option>
+          <option>Low</option>
+        </select>
+
+        <h3>Summary</h3>
+        <p>Total Tickets: 10</p>
+        <p>Open: 5</p>
+        <p>In Progress: 3</p>
+        <p>Closed: 2</p>
+      </aside>
+
+      <section class="ticket-list">
+        <h2>Tickets</h2>
+
+        <div class="ticket">
+          <div class="ticket-info">
+            <h3>#TCK001 - Payment Issue</h3>
+            <p>Customer: John Doe</p>
+            <p>Date: Oct 20, 2025</p>
+          </div>
+          <div class="labels">
+            <span class="priority high">High</span>
+            <span class="status open">Open</span>
+          </div>
+        </div>
+
+        <div class="ticket">
+          <div class="ticket-info">
+            <h3>#TCK002 - Login Error</h3>
+            <p>Customer: Sarah Lee</p>
+            <p>Date: Oct 18, 2025</p>
+          </div>
+          <div class="labels">
+            <span class="priority medium">Medium</span>
+            <span class="status progress">In Progress</span>
+          </div>
+        </div>
+
+        <div class="ticket">
+          <div class="ticket-info">
+            <h3>#TCK003 - Refund Request</h3>
+            <p>Customer: Bright Tech</p>
+            <p>Date: Oct 15, 2025</p>
+          </div>
+          <div class="labels">
+            <span class="priority low">Low</span>
+            <span class="status closed">Closed</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="conversation">
+        <h2>Conversation Preview</h2>
+        <div class="chat-box">
+          <div class="message user">
+            <p>
+              <strong>John Mike:</strong> Hi, I made a payment but my order
+              didn’t go through.
+            </p>
+          </div>
+          <div class="message support">
+            <p>
+              <strong>Support:</strong> Hello John, sorry for the issue. Could
+              you share your transaction ID?
+            </p>
+          </div>
+          <div class="message user">
+            <p><strong>John Doe:</strong> Sure, it’s TXN12345678.</p>
+          </div>
+        </div>
+
+        <div class="reply-box">
+          <input type="text" placeholder="Type a reply..." />
+          <button>Send</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
